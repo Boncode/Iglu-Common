@@ -13,4 +13,6 @@ public interface Event {
     String getDescription();
 
     String getMessage();
+
+    default String getHtmlMessage() {return null;}
 }
