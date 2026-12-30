@@ -9,7 +9,8 @@ public class BasicEventTrigger {
         BELOW_PREVIOUS,
 //        PERCENTAGE_GREATER_THAN,
 //        PERCENTAGE_SMALLER_THAN,
-        HAS_CHANGED
+        HAS_CHANGED,
+        CROSSED_THRESHOLD
     }
 
     private long id;
