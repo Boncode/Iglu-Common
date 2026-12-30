@@ -7,8 +7,8 @@ public class BasicEventTrigger {
         BELOW_THRESHOLD,
         ABOVE_PREVIOUS,
         BELOW_PREVIOUS,
-        PERCENTAGE_GREATER_THAN,
-        PERCENTAGE_SMALLER_THAN,
+//        PERCENTAGE_GREATER_THAN,
+//        PERCENTAGE_SMALLER_THAN,
         HAS_CHANGED
     }
 
